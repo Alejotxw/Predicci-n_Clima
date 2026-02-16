@@ -12,14 +12,14 @@ Una aplicación web interactiva construida con **Streamlit** que utiliza la inte
 * **Interfaz Moderna:** Creado con Streamlit para una experiencia de usuario rápida y limpia.
 
 ## 🛠️ Arquitectura
-
+```
 ├── 📄 LICENSE
 ├── 📝 README.md
 ├── 🐍 app.py
 ├── 🐍 ia_service.py
 ├── 🐍 model_logic.py
 └── 📄 requirements.txt
-
+```
 
 ## 📋 Requisitos Previos
 
